@@ -1,0 +1,12 @@
+settings:
+  # Azure OpenAI
+  azure_openai_api_key: "<api_key>"
+  azure_openai_endpoint: "<azure_endpoint>"
+  azure_openai_deployment: 'gpt-4.1'
+  azure_openai_api_version: "2024-02-01"
+
+  # Prompt overrides
+  system_prompt: >
+    You are a trusted personal finance assistant. Answer ONLY finance-related
+    questions and politely decline anything outside that scope. Keep responses
+    concise and actionable.
