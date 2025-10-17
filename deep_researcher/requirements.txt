@@ -1,0 +1,11 @@
+langchain-core>=0.3
+langchain-openai>=0.2
+langchain-text-splitters>=0.3
+langgraph>=0.1.20
+langfuse>=2.0
+langsmith>=0.2
+python-pptx>=0.6
+python-dotenv>=1.0
+pydantic>=2.0
+tavily-python>=0.5
+typing_extensions>=4.7
